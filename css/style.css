@@ -575,3 +575,135 @@ footer p { color: #7aafc8; font-size: 13px; }
     background: #eaf2fa;
 }
 }
+
+
+/* =========================
+   PAGES DE DETAIL DES PROJETS
+   ========================= */
+.detail-projet {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 42px 24px 64px;
+}
+.retour {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #2a5a8c;
+    font-weight: 600;
+}
+.retour:hover { color: #00b050; }
+.intro-projet {
+    background: linear-gradient(120deg, #1b3a5c, #2a5a8c);
+    color: #ffffff;
+    padding: 52px 44px;
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(27,58,92,0.12);
+}
+.intro-projet h1 {
+    color: #ffffff;
+    font-size: clamp(32px, 5vw, 46px);
+    margin-bottom: 16px;
+}
+.intro-projet p {
+    max-width: 760px;
+    color: #e2effa;
+    line-height: 1.8;
+}
+.infos-projet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+.infos-projet span {
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+.bloc-projet {
+    margin: 42px 0;
+}
+.bloc-projet h2 {
+    color: #1b3a5c;
+    font-size: 27px;
+    margin-bottom: 18px;
+    padding-left: 15px;
+    border-left: 4px solid #00b050;
+}
+.bloc-projet h3 {
+    color: #2a5a8c;
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    margin: 22px 0 9px;
+}
+.bloc-projet p, .bloc-projet li {
+    color: #4a6a8a;
+    line-height: 1.85;
+    margin-bottom: 12px;
+}
+.bloc-projet ul, .bloc-projet ol {
+    padding-left: 24px;
+    margin: 10px 0 18px;
+}
+.grille-projet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+.carte-projet {
+    background: #f5f8fc;
+    border: 1px solid #c8dff0;
+    border-radius: 12px;
+    padding: 22px;
+}
+.carte-projet h3 {
+    margin: 0 0 9px;
+    color: #1b3a5c;
+}
+.carte-projet p { margin: 0; font-size: 14px; }
+.capture-projet {
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    text-align: center;
+    color: #5a7a96;
+    background: #f5f8fc;
+    border: 2px dashed #b8d4ec;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.competences-projet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+.competences-projet span {
+    display: inline-block;
+    background: rgba(0,176,80,0.12);
+    color: #007a38;
+    border: 1px solid rgba(0,176,80,0.18);
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.etape {
+    border-left: 3px solid #00b050;
+    padding: 2px 0 8px 22px;
+    margin: 25px 0;
+}
+.etape h3 { margin-top: 0; }
+.detail-projet > .btn-projet { margin-top: 4px; }
+@media (max-width: 600px) {
+    .detail-projet { padding: 28px 18px 48px; }
+    .intro-projet { padding: 34px 24px; }
+    .bloc-projet { margin: 32px 0; }
+    .bloc-projet h2 { font-size: 23px; }
+}
