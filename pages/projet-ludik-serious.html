@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludik &amp; Serious – Projet web collaboratif | Guillaume Crampe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link ">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-submenu">
+                        <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                        <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="nav-link">Veille</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+<main class="detail-projet">
+    <a href="realisations.html" class="retour">← Retour aux réalisations</a>
+    <header class="intro-projet">
+        <h1>Ludik &amp; Serious – Application web collaborative</h1>
+        <p>Projet réalisé en équipe en deuxième année de BTS SIO, dans le cadre d'une démarche de travail en méthode Agile SCRUM. L'objectif était de concevoir une application web permettant de partager des publications associées à des projets au sein d'une organisation fictive.</p>
+        <div class="infos-projet">
+            <span>BTS SIO – SLAM</span>
+            <span>Projet en équipe</span>
+            <span>Méthode Agile SCRUM</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+        </div>
+    </header>
+
+    <section class="bloc-projet">
+        <h2>Présentation du projet</h2>
+        <p>Ludik &amp; Serious est une application web développée collectivement dans le cadre de la deuxième année de BTS SIO. Le projet s'appuie sur une architecture PHP MVC et une base de données MySQL.</p>
+        <p>La plateforme permet aux utilisateurs de créer un compte, de se connecter et de consulter un fil d'actualité regroupant des publications rattachées à différents projets. Un espace administrateur permet également de gérer les comptes et les projets proposés sur la plateforme.</p>
+        <p>Le travail a été réalisé en groupe : les membres de l'équipe ont participé à la conception et au développement de l'application.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Fonctionnalités principales</h2>
+        <div class="grille-projet">
+            <div class="carte-projet">
+                <h3>Comptes utilisateurs</h3>
+                <p>Inscription, connexion et déconnexion. Les utilisateurs disposent d'un compte associé à un rôle.</p>
+            </div>
+            <div class="carte-projet">
+                <h3>Fil d'actualité</h3>
+                <p>Consultation des publications créées par les membres et associées à un projet.</p>
+            </div>
+            <div class="carte-projet">
+                <h3>Gestion des publications</h3>
+                <p>Création, modification et suppression de ses propres publications, avec un titre, une description et un projet associé.</p>
+            </div>
+            <div class="carte-projet">
+                <h3>Espace administrateur</h3>
+                <p>Accès réservé aux administrateurs pour créer des comptes et ajouter des projets à la plateforme.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Organisation et développement</h2>
+        <h3>Travail en équipe et méthode Agile</h3>
+        <p>Le projet a été mené en groupe en s'appuyant sur la méthode Agile SCRUM. Cette organisation a permis de travailler collectivement sur les différentes fonctionnalités de l'application et de coordonner les avancées de l'équipe.</p>
+        <h3>Architecture MVC</h3>
+        <p>Le code est organisé en plusieurs parties : les modèles représentent les données, les vues affichent les pages et les contrôleurs gèrent les actions demandées. Des classes DAO assurent les échanges avec la base de données.</p>
+        <h3>Base de données</h3>
+        <p>La base MySQL contient notamment les utilisateurs, les projets et les publications. Les publications sont reliées à leur auteur et au projet auquel elles se rapportent.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Sécurité de l'application</h2>
+        <ul>
+            <li>Hachage des mots de passe lors de la création des comptes.</li>
+            <li>Gestion des sessions pour identifier les utilisateurs connectés.</li>
+            <li>Contrôle de l'accès à l'espace administrateur selon le rôle du compte.</li>
+            <li>Protection des formulaires contre les requêtes CSRF à l'aide de jetons.</li>
+            <li>Vérification des droits côté serveur pour la modification et la suppression des publications.</li>
+            <li>Utilisation de requêtes préparées pour les échanges avec la base de données.</li>
+        </ul>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Technologies et outils</h2>
+        <div class="competences-projet">
+            <span>PHP</span>
+            <span>Architecture MVC</span>
+            <span>MySQL</span>
+            <span>SQL</span>
+            <span>PDO</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Sessions PHP</span>
+            <span>SCRUM</span>
+            <span>Travail collaboratif</span>
+            <span>GitHub</span>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Compétences mobilisées</h2>
+        <ul>
+            <li>Participer à la conception et au développement d'une application web en équipe.</li>
+            <li>Organiser le code selon une architecture MVC.</li>
+            <li>Créer et exploiter une base de données relationnelle MySQL.</li>
+            <li>Développer des fonctionnalités de gestion de comptes et de publications.</li>
+            <li>Mettre en place des contrôles de sécurité et de droits d'accès.</li>
+            <li>Travailler en équipe et coordonner les développements dans une démarche Agile.</li>
+        </ul>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Bilan personnel</h2>
+        <p>Ce projet collectif m'a permis de participer au développement d'une application web plus complète et de travailler avec les autres membres de l'équipe sur des fonctionnalités complémentaires. Il m'a également permis de consolider mes connaissances en PHP, en architecture MVC et en gestion d'une base de données MySQL.</p>
+        <p>Le travail en méthode Agile m'a sensibilisé à l'importance de la communication, de la répartition des tâches et du suivi régulier de l'avancement pour mener un projet informatique en équipe.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Code source</h2>
+        <p>Le code source du projet est disponible sur GitHub.</p>
+        <a href="https://github.com/yMaaaaa/devops-projet" target="_blank" rel="noopener noreferrer">Consulter le dépôt GitHub de Ludik &amp; Serious</a>
+    </section>
+
+    <a href="realisations.html" class="btn-projet">Retour aux réalisations</a>
+</main>
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Guillaume Crampé — Portfolio. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

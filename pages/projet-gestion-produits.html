@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application PHP MVC – Gestion des produits | Guillaume Crampe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link ">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-submenu">
+                        <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                        <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="nav-link">Veille</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+<main class="detail-projet">
+<a href="realisations.html" class="retour">← Retour aux réalisations</a>
+<header class="intro-projet">
+<h1>Application PHP MVC – Gestion des produits, authentification et rôles</h1>
+<p>Évolution d'une application web de gestion de produits afin de sécuriser l'accès aux fonctionnalités. Le projet regroupe la mise en place d'un système d'authentification, la gestion des utilisateurs et l'organisation des droits par rôles et permissions.</p>
+<div class="infos-projet"><span>BTS SIO – SLAM</span><span>PHP</span><span>Architecture MVC</span><span>MySQL</span><span>Sécurité applicative</span></div>
+</header>
+<section class="bloc-projet">
+<h2>Présentation du projet</h2>
+<p>Ce projet consiste à faire évoluer une application web de gestion de produits développée en PHP selon le modèle MVC. Il rassemble deux parties complémentaires : l'authentification et la gestion des utilisateurs (AP3.1 B), puis la gestion des rôles applicatifs et des permissions (AP3.1 C).</p>
+<p>L'objectif est de permettre aux utilisateurs de se connecter et d'accéder uniquement aux fonctionnalités correspondant à leurs droits.</p>
+</section>
+<section class="bloc-projet">
+<h2>Partie 1 – Authentification et gestion des utilisateurs</h2>
+<p>La première étape a consisté à mettre en place un système de connexion et à gérer les comptes utilisateurs dans l'application.</p>
+<div class="grille-projet">
+<div class="carte-projet"><h3>Gestion des comptes</h3><p>Création, modification et suppression des utilisateurs depuis l'application.</p></div>
+<div class="carte-projet"><h3>Connexion et déconnexion</h3><p>Formulaire de connexion, vérification des identifiants et gestion de la session utilisateur.</p></div>
+<div class="carte-projet"><h3>Sécurisation des mots de passe</h3><p>Hachage des mots de passe avant leur enregistrement en base de données et vérification lors de la connexion.</p></div>
+<div class="carte-projet"><h3>Profils utilisateurs</h3><p>Distinction entre les utilisateurs classiques et les administrateurs, avec des possibilités différentes dans l'interface.</p></div>
+</div>
+</section>
+<section class="bloc-projet">
+<h2>Partie 2 – Rôles applicatifs et permissions</h2>
+<p>La deuxième étape approfondit la gestion des droits. Les rôles regroupent des permissions qui déterminent les actions autorisées pour chaque utilisateur.</p>
+<h3>Gestion des rôles et des permissions</h3>
+<p>La base de données est complétée pour associer les utilisateurs à des rôles et les rôles à des permissions. Cette organisation permet de distinguer les droits de consultation, de création, de modification et de suppression des produits, ainsi que les droits liés à la gestion des utilisateurs.</p>
+<h3>Affichage adapté au profil</h3>
+<p>Les menus et les actions proposés dans l'interface sont adaptés aux rôles de l'utilisateur connecté. Un utilisateur qui dispose uniquement du droit de lecture ne voit pas les commandes de modification ou de suppression.</p>
+<h3>Contrôle des accès</h3>
+<p>Les permissions sont également vérifiées côté serveur avant l'exécution des actions. L'application doit donc empêcher un utilisateur non autorisé d'accéder directement à une fonctionnalité en saisissant son adresse dans le navigateur.</p>
+</section>
+<section class="bloc-projet">
+<h2>Exemples de droits</h2>
+<div class="grille-projet">
+<div class="carte-projet"><h3>Utilisateur classique</h3><p>Consultation de la liste des produits, sans accès aux actions de gestion.</p></div>
+<div class="carte-projet"><h3>Gestionnaire des produits</h3><p>Consultation, création, modification et suppression des produits.</p></div>
+<div class="carte-projet"><h3>Administrateur</h3><p>Droits de gestion des produits et permissions liées à l'administration des utilisateurs.</p></div>
+</div>
+</section>
+<section class="bloc-projet">
+<h2>Technologies et environnement</h2>
+<div class="competences-projet">
+<span>PHP</span><span>Architecture MVC</span><span>MySQL</span><span>SQL</span><span>PDO</span><span>HTML</span><span>CSS</span><span>Sessions PHP</span><span>Hachage des mots de passe</span><span>Authentification</span><span>Rôles et permissions</span><span>Contrôle des accès</span><span>Tests fonctionnels</span>
+</div>
+</section>
+<section class="bloc-projet">
+<h2>Compétences mobilisées</h2>
+<ul>
+<li>Développer et faire évoluer une application web organisée selon l'architecture MVC.</li>
+<li>Interroger et mettre à jour une base de données avec SQL.</li>
+<li>Mettre en place une authentification et gérer les sessions utilisateur.</li>
+<li>Protéger les mots de passe grâce au hachage.</li>
+<li>Organiser les droits avec des rôles et des permissions.</li>
+<li>Contrôler les autorisations avant l'exécution des fonctionnalités.</li>
+<li>Tester les accès avec différents profils et corriger les dysfonctionnements.</li>
+</ul>
+</section>
+<section class="bloc-projet">
+<h2>Bilan personnel</h2>
+<p>Ce projet m'a permis d'approfondir le développement PHP avec une architecture MVC et de mieux comprendre la sécurisation d'une application web. J'ai travaillé sur l'authentification, le stockage sécurisé des mots de passe, les sessions et la gestion des autorisations.</p>
+<p>La mise en place des rôles et des permissions m'a notamment permis de comprendre qu'il est indispensable de contrôler les droits côté serveur, et pas seulement de masquer les éléments de l'interface.</p>
+</section>
+<a href="realisations.html" class="btn-projet">Retour aux réalisations</a>
+</main>
+<footer><div class="container"><p>&copy; 2026 Guillaume Crampé — Portfolio. Tous droits réservés.</p></div></footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
