@@ -176,3 +176,55 @@ window.addEventListener('scroll', () => {
     
     lastScroll = currentScroll;
 });
+
+// AGRANDISSEMENT DES CAPTURES DES PAGES PROJETS
+document.addEventListener('DOMContentLoaded', () => {
+    const imagesProjet = document.querySelectorAll('.capture-image img');
+    if (!imagesProjet.length) return;
+
+    const lightbox = document.createElement('div');
+    lightbox.className = 'lightbox-projet';
+    lightbox.hidden = true;
+    lightbox.setAttribute('role', 'dialog');
+    lightbox.setAttribute('aria-modal', 'true');
+    lightbox.setAttribute('aria-label', 'Agrandissement de la capture');
+
+    const imageAgrandie = document.createElement('img');
+    imageAgrandie.alt = '';
+
+    const boutonFermer = document.createElement('button');
+    boutonFermer.className = 'lightbox-fermer';
+    boutonFermer.type = 'button';
+    boutonFermer.innerHTML = '&times;';
+    boutonFermer.setAttribute('aria-label', 'Fermer l’image agrandie');
+
+    lightbox.appendChild(imageAgrandie);
+    lightbox.appendChild(boutonFermer);
+    document.body.appendChild(lightbox);
+
+    function fermerLightbox() {
+        lightbox.hidden = true;
+        imageAgrandie.removeAttribute('src');
+        document.body.style.overflow = '';
+    }
+
+    imagesProjet.forEach(image => {
+        image.addEventListener('click', () => {
+            imageAgrandie.src = image.src;
+            imageAgrandie.alt = image.alt;
+            lightbox.hidden = false;
+            document.body.style.overflow = 'hidden';
+            boutonFermer.focus();
+        });
+    });
+
+    boutonFermer.addEventListener('click', fermerLightbox);
+
+    lightbox.addEventListener('click', event => {
+        if (event.target === lightbox) fermerLightbox();
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !lightbox.hidden) fermerLightbox();
+    });
+});
