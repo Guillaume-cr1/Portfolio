@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetcarMVC | Guillaume Crampe</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .detail-projet { max-width: 1100px; margin: 50px auto; padding: 0 22px; }
+        .retour { display: inline-block; margin-bottom: 25px; color: #2a5a8c; }
+        .intro-projet { background: linear-gradient(120deg,#1b3a5c,#2a5a8c); color: white; padding: 55px 40px; border-radius: 16px; }
+        .intro-projet h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .intro-projet p { max-width: 750px; line-height: 1.8; }
+        .infos-projet { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+        .infos-projet span { background: rgba(255,255,255,.15); padding: 9px 15px; border-radius: 20px; }
+        .bloc-projet { margin: 45px 0; }
+        .bloc-projet h2 { color: #1b3a5c; border-left: 5px solid #00b050; padding-left: 15px; margin-bottom: 20px; }
+        .bloc-projet p, .bloc-projet li { line-height: 1.8; }
+        .grille-projet { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 18px; }
+        .carte-projet { background: #f4f8fb; padding: 22px; border-radius: 12px; }
+        .carte-projet h3 { color: #2a5a8c; margin-bottom: 10px; }
+        .capture-projet { background: #edf2f7; border: 2px dashed #9aafc2; padding: 35px; text-align: center; border-radius: 12px; color: #526579; }
+        .competences span { display: inline-block; background: #e4f2eb; color: #176b3b; padding: 8px 13px; margin: 5px; border-radius: 20px; }
+        .etape { border-left: 3px solid #00b050; padding: 4px 0 8px 22px; margin: 25px 0; }
+        @media(max-width:600px) { .intro-projet { padding: 35px 22px; } .intro-projet h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link ">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-submenu">
+                        <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                        <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="nav-link">Veille</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+<main class="detail-projet">
+    <a class="retour" href="realisations.html">← Retour aux réalisations</a>
+
+    <header class="intro-projet">
+        <h1>NetcarMVC</h1>
+        <p>
+            Découverte de la gestion de versions avec Git et GitLab à travers
+            la modification et le suivi d'une application Web développée en PHP
+            selon une architecture MVC.
+        </p>
+        <div class="infos-projet">
+            <span>Projet scolaire</span>
+            <span>PHP</span>
+            <span>Architecture MVC</span>
+            <span>Git / GitLab</span>
+        </div>
+    </header>
+
+    <section class="bloc-projet">
+        <h2>Présentation du projet</h2>
+        <p>
+            Ce travail avait pour objectif de découvrir et de mettre en pratique
+            un système de gestion de versions. Pour cela, nous avons utilisé
+            une application Web existante nommée NetcarMVC.
+        </p>
+        <p>
+            Le projet consistait à prendre en main le code, effectuer plusieurs
+            modifications, enregistrer les différentes versions avec Git et
+            synchroniser le travail avec un dépôt distant GitLab.
+        </p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Objectifs</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>Découvrir Git</h3>
+                <p>Comprendre le suivi des modifications et l'historique du code.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Modifier l'application</h3>
+                <p>Intervenir sur plusieurs fichiers PHP, HTML et CSS du projet.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Gérer les versions</h3>
+                <p>Créer des commits pour conserver les différentes étapes du travail.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Utiliser GitLab</h3>
+                <p>Relier le projet local à un dépôt distant et synchroniser les modifications.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Déroulement du travail</h2>
+
+        <div class="etape">
+            <h3>1. Prise en main de l'application</h3>
+            <p>
+                J'ai commencé par ouvrir le projet NetcarMVC dans Visual Studio
+                Code afin de comprendre son organisation et repérer les
+                différents fichiers utilisés par l'application.
+            </p>
+            <p>
+                J'ai ensuite lancé le serveur local pour vérifier le
+                fonctionnement du site avant de commencer les modifications.
+            </p>
+        </div>
+
+        <div class="etape">
+            <h3>2. Modifications de l'application</h3>
+            <p>
+                Plusieurs fichiers ont été modifiés, notamment les fichiers
+                liés à l'en-tête, au pied de page, à la page d'accueil et
+                à la feuille de style.
+            </p>
+            <p>
+                Une fonctionnalité d'affichage de l'heure a été ajoutée
+                à la page. Des ajustements ont également été réalisés
+                sur la présentation du site.
+            </p>
+        </div>
+
+        <div class="etape">
+            <h3>3. Première version avec Git</h3>
+            <p>
+                J'ai utilisé Git pour initialiser le suivi du projet,
+                ajouter les fichiers à l'index et créer un premier commit.
+                Cette étape permet de conserver un état de référence
+                de l'application.
+            </p>
+        </div>
+
+        <div class="etape">
+            <h3>4. Connexion à GitLab</h3>
+            <p>
+                J'ai ensuite créé un dépôt distant sur le portail GitLab
+                du lycée. Le dépôt local a été relié au dépôt distant
+                grâce à la configuration du remote origin.
+            </p>
+            <p>
+                La branche principale a été nommée main, puis les fichiers
+                ont été synchronisés avec le dépôt distant. J'ai vérifié
+                que les modifications étaient bien présentes sur GitLab.
+            </p>
+        </div>
+
+        <div class="etape">
+            <h3>5. Corrections et nouvelle version</h3>
+            <p>
+                Une correction a été apportée à la connexion à la base de
+                données dans le fichier AgenceDAO.php. L'affichage de la
+                liste des agences a également été modifié afin de les
+                consulter par ordre alphabétique.
+            </p>
+            <p>
+                Les modifications ont ensuite été enregistrées dans Git
+                et synchronisées avec le dépôt distant.
+            </p>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Outils et technologies utilisés</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>PHP</h3>
+                <p>Langage utilisé par l'application Web NetcarMVC.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Architecture MVC</h3>
+                <p>Organisation de l'application entre modèles, vues et contrôleurs.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Visual Studio Code</h3>
+                <p>Édition du code et utilisation des fonctionnalités Git.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Git et GitLab</h3>
+                <p>Gestion de versions, commits et synchronisation du dépôt distant.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Captures du projet</h2>
+        <p>Tu peux ajouter des captures de l'application et de ton dépôt GitLab.</p>
+        <div class="grille-projet">
+            <div class="capture-projet">Capture de l'application NetcarMVC</div>
+            <div class="capture-projet">Capture du code dans VS Code</div>
+            <div class="capture-projet">Capture de l'historique des commits</div>
+            <div class="capture-projet">Capture du dépôt GitLab</div>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Compétences mobilisées</h2>
+        <div class="competences">
+            <span>PHP</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Architecture MVC</span>
+            <span>Git</span>
+            <span>GitLab</span>
+            <span>Visual Studio Code</span>
+            <span>Gestion de versions</span>
+            <span>Base de données</span>
+            <span>Débogage</span>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Bilan personnel</h2>
+        <p>
+            Ce projet m'a permis de comprendre l'intérêt d'un outil de
+            gestion de versions dans le développement informatique.
+            J'ai appris à enregistrer les étapes de mon travail avec
+            des commits et à retrouver l'historique des modifications.
+        </p>
+        <p>
+            J'ai également découvert le fonctionnement d'un dépôt distant
+            GitLab et la synchronisation entre un projet local et un
+            espace partagé. Enfin, les modifications apportées à
+            NetcarMVC m'ont permis de retravailler sur une application
+            PHP organisée selon le modèle MVC.
+        </p>
+    </section>
+
+    <a class="btn-projet" href="realisations.html">Retour aux réalisations</a>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

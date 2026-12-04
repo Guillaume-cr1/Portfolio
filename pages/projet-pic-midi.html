@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique du Pic du Midi | Guillaume Crampe</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .detail-projet { max-width: 1100px; margin: 50px auto; padding: 0 22px; }
+        .retour { display: inline-block; margin-bottom: 25px; color: #2a5a8c; }
+        .intro-projet { background: linear-gradient(120deg,#1b3a5c,#2a5a8c); color: white; padding: 55px 40px; border-radius: 16px; }
+        .intro-projet h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .intro-projet p { max-width: 750px; line-height: 1.8; }
+        .infos-projet { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+        .infos-projet span { background: rgba(255,255,255,.15); padding: 9px 15px; border-radius: 20px; }
+        .bloc-projet { margin: 45px 0; }
+        .bloc-projet h2 { color: #1b3a5c; border-left: 5px solid #00b050; padding-left: 15px; margin-bottom: 20px; }
+        .bloc-projet p, .bloc-projet li { line-height: 1.8; }
+        .grille-projet { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 18px; }
+        .carte-projet { background: #f4f8fb; padding: 22px; border-radius: 12px; }
+        .carte-projet h3 { color: #2a5a8c; margin-bottom: 10px; }
+        .capture-projet { background: #edf2f7; border: 2px dashed #9aafc2; padding: 35px; text-align: center; border-radius: 12px; color: #526579; }
+        .competences span { display: inline-block; background: #e4f2eb; color: #176b3b; padding: 8px 13px; margin: 5px; border-radius: 20px; }
+        @media(max-width:600px) { .intro-projet { padding: 35px 22px; } .intro-projet h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link ">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-submenu">
+                        <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                        <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="nav-link">Veille</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+<main class="detail-projet">
+    <a class="retour" href="realisations.html">← Retour aux réalisations</a>
+
+    <header class="intro-projet">
+        <h1>Boutique du Pic du Midi</h1>
+        <p>
+            Création d'une page d'accueil statique avec WordPress pour présenter
+            la boutique du Pic du Midi de Bigorre et son environnement touristique.
+        </p>
+        <div class="infos-projet">
+            <span>Projet scolaire</span>
+            <span>WordPress</span>
+            <span>WampServer</span>
+            <span>Intégration Web</span>
+        </div>
+    </header>
+
+    <section class="bloc-projet">
+        <h2>Contexte du projet</h2>
+        <p>
+            Le Pic du Midi de Bigorre est un site connu pour ses activités
+            scientifiques et touristiques. Le développement de son activité
+            touristique s'accompagne notamment d'un musée, d'un restaurant
+            et d'une boutique.
+        </p>
+        <p>
+            Dans le cadre de cette mission, l'objectif était de réaliser une
+            première page d'accueil pour la boutique à l'aide du CMS WordPress.
+            Le site devait présenter le lieu et donner envie aux visiteurs
+            de découvrir la boutique.
+        </p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Objectifs</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>Installer WordPress</h3>
+                <p>Mettre en place un environnement de travail local avec WampServer.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Personnaliser le thème</h3>
+                <p>Utiliser le thème North Shore et adapter son apparence à l'identité du Pic du Midi.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Créer la page d'accueil</h3>
+                <p>Structurer les contenus et présenter les informations essentielles.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Soigner l'affichage</h3>
+                <p>Vérifier la présentation générale, les images et le menu de navigation.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Étapes de réalisation</h2>
+
+        <h3>1. Installation de l'environnement</h3>
+        <p>
+            J'ai commencé par préparer l'environnement local avec WampServer,
+            puis installer WordPress afin de pouvoir développer et tester le
+            site directement sur mon ordinateur.
+        </p>
+        <p>
+            Un VirtualHost local a été configuré pour accéder au site depuis
+            le navigateur et une interface d'administration a permis de gérer
+            les contenus et les paramètres WordPress.
+        </p>
+
+        <h3>2. Configuration du thème WordPress</h3>
+        <p>
+            Le thème North Shore a été utilisé comme base graphique. J'ai
+            travaillé sur les paramètres de personnalisation : logo,
+            titre du site, slogan, favicon et image d'en-tête.
+        </p>
+        <p>
+            Les ressources graphiques fournies dans le sujet ont été intégrées
+            afin de respecter l'identité visuelle demandée.
+        </p>
+
+        <h3>3. Création de la page d'accueil</h3>
+        <p>
+            J'ai créé une page intitulée « Accueil » et organisé son contenu
+            avec les blocs WordPress. La page devait présenter le Pic du Midi,
+            expliquer les raisons de son ouverture au public et évoquer ses
+            espaces commerciaux, dont la boutique.
+        </p>
+
+        <h3>4. Navigation et vérifications</h3>
+        <p>
+            Le menu principal a été configuré pour proposer les entrées
+            « Accueil » et « Meilleure journée ». La page d'accueil a ensuite
+            été définie comme page statique du site.
+        </p>
+        <p>
+            Enfin, j'ai vérifié le rendu dans le navigateur et contrôlé
+            l'affichage des différents éléments.
+        </p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Outils et technologies</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>WordPress</h3>
+                <p>Gestion des pages, des menus, du thème et des contenus.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>WampServer</h3>
+                <p>Environnement local permettant d'exécuter le site.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>North Shore</h3>
+                <p>Thème WordPress utilisé pour construire la présentation du site.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Captures du projet</h2>
+        <p>Ajoute ici tes propres captures d'écran du site réalisé.</p>
+        <div class="grille-projet">
+            <div class="capture-projet">Capture de la page d'accueil</div>
+            <div class="capture-projet">Capture de la personnalisation WordPress</div>
+            <div class="capture-projet">Capture du menu de navigation</div>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Compétences mobilisées</h2>
+        <div class="competences">
+            <span>WordPress</span>
+            <span>WampServer</span>
+            <span>Gestion de contenu</span>
+            <span>Intégration Web</span>
+            <span>Organisation des pages</span>
+            <span>Ergonomie</span>
+            <span>Gestion des médias</span>
+            <span>Tests et vérifications</span>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Bilan personnel</h2>
+        <p>
+            Ce projet m'a permis de découvrir plus concrètement le fonctionnement
+            d'un CMS et les possibilités de personnalisation offertes par
+            WordPress. J'ai appris à installer un site en local, à configurer
+            un thème et à organiser les contenus d'une page d'accueil.
+        </p>
+        <p>
+            J'ai également compris l'importance de respecter une identité
+            graphique et de structurer les informations pour rendre un site
+            clair et agréable à consulter.
+        </p>
+    </section>
+
+    <a class="btn-projet" href="realisations.html">Retour aux réalisations</a>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

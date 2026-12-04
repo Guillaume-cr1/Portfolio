@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Forgeurs de Pixel | Guillaume Crampe</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .detail-projet { max-width: 1100px; margin: 50px auto; padding: 0 22px; }
+        .retour { display: inline-block; margin-bottom: 25px; color: #2a5a8c; }
+        .intro-projet { background: linear-gradient(120deg,#1b3a5c,#2a5a8c); color: white; padding: 55px 40px; border-radius: 16px; }
+        .intro-projet h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .intro-projet p { max-width: 750px; line-height: 1.8; }
+        .infos-projet { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+        .infos-projet span { background: rgba(255,255,255,.15); padding: 9px 15px; border-radius: 20px; }
+        .bloc-projet { margin: 45px 0; }
+        .bloc-projet h2 { color: #1b3a5c; border-left: 5px solid #00b050; padding-left: 15px; margin-bottom: 20px; }
+        .bloc-projet p, .bloc-projet li { line-height: 1.8; }
+        .grille-projet { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 18px; }
+        .carte-projet { background: #f4f8fb; padding: 22px; border-radius: 12px; }
+        .carte-projet h3 { color: #2a5a8c; margin-bottom: 10px; }
+        .capture-projet { background: #edf2f7; border: 2px dashed #9aafc2; padding: 35px; text-align: center; border-radius: 12px; color: #526579; }
+        .competences span { display: inline-block; background: #e4f2eb; color: #176b3b; padding: 8px 13px; margin: 5px; border-radius: 20px; }
+        @media(max-width:600px) { .intro-projet { padding: 35px 22px; } .intro-projet h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link ">Accueil</a></li>
+                <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+                <li><a href="competences.html" class="nav-link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                    <ul class="nav-submenu">
+                        <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                        <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="nav-link">Veille</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+<main class="detail-projet">
+    <a class="retour" href="realisations.html">← Retour aux réalisations</a>
+
+    <header class="intro-projet">
+        <h1>Les Forgeurs de Pixel</h1>
+        <p>
+            Conception et mise en place d'une infrastructure informatique complète
+            pour un studio de développement de jeux vidéo souhaitant ouvrir de
+            nouveaux locaux à Pau.
+        </p>
+        <div class="infos-projet">
+            <span>Projet scolaire</span>
+            <span>Travail en binôme</span>
+            <span>Avec Paul Faudois</span>
+            <span>Infrastructure réseau</span>
+        </div>
+    </header>
+
+    <section class="bloc-projet">
+        <h2>Présentation du projet</h2>
+        <p>
+            Les Forgeurs de Pixel est une entreprise fictive spécialisée dans la
+            création de jeux vidéo. Dans le cadre de ce projet, l'entreprise
+            souhaite ouvrir un nouveau studio de 15 personnes dans ses locaux
+            situés à Pau.
+        </p>
+        <p>
+            Notre mission consistait à étudier les besoins de l'entreprise puis
+            à proposer une infrastructure informatique adaptée à son activité.
+            Le travail a été réalisé en équipe de deux, avec Paul Faudois.
+        </p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Objectifs et besoins</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>Infrastructure réseau</h3>
+                <p>Organiser le réseau des locaux et séparer les différents espaces de travail.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Serveur central</h3>
+                <p>Installer et configurer un serveur Windows Server 2025.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Services informatiques</h3>
+                <p>Mettre à disposition des services Web, FTP, fichiers, base de données et accès distant.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Sécurité</h3>
+                <p>Prévoir une architecture sécurisée, des droits d'accès et une veille sur les vulnérabilités.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Travail réalisé</h2>
+
+        <h3>1. Étude et préparation de l'infrastructure</h3>
+        <p>
+            Nous avons commencé par analyser les besoins de l'entreprise et
+            l'organisation de ses locaux. Nous avons ensuite choisi les
+            équipements nécessaires : postes informatiques, serveur,
+            commutateurs réseau et pare-feu.
+        </p>
+        <p>
+            Nous avons également réalisé un devis du matériel ainsi que des
+            schémas physiques et logiques pour représenter l'infrastructure.
+        </p>
+
+        <h3>2. Plan d'adressage et organisation du réseau</h3>
+        <p>
+            Nous avons défini un plan d'adressage IP et réfléchi à la séparation
+            des réseaux. Le comité directeur devait notamment disposer d'un
+            réseau distinct du pôle créatif. Le cahier des charges demandait
+            également la mise en place d'une DMZ et de règles de sécurité.
+        </p>
+
+        <h3>3. Installation et configuration du serveur</h3>
+        <p>
+            Nous avons travaillé sur une machine virtuelle Windows Server 2025.
+            Nous avons configuré son nom, son adresse IP fixe et les comptes
+            utilisateurs nécessaires.
+        </p>
+        <p>
+            Plusieurs services ont ensuite été mis en place :
+        </p>
+        <ul>
+            <li><strong>IIS :</strong> hébergement d'un site Web accessible depuis le réseau local.</li>
+            <li><strong>FTP :</strong> transfert de fichiers à distance.</li>
+            <li><strong>Partages de fichiers :</strong> organisation des dossiers et gestion des autorisations.</li>
+            <li><strong>SQL Server :</strong> installation du serveur de base de données et création de la base PROJETS.</li>
+            <li><strong>RDP :</strong> prise en main du serveur à distance.</li>
+        </ul>
+
+        <h3>4. Sécurité et vérifications</h3>
+        <p>
+            Nous avons pris en compte les droits d'accès aux ressources partagées
+            et les besoins de connexion à distance. Nous avons également
+            recherché les vulnérabilités CVE concernant Windows Server 2025,
+            conformément aux consignes.
+        </p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Architecture et configuration</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>Serveur</h3>
+                <p>Windows Server 2025</p>
+                <p>Nom : SRV_CGFP</p>
+                <p>Adresse IP : 172.31.2.10</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Services</h3>
+                <p>IIS, FTP, SQL Server, partage de fichiers et RDP.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Base de données</h3>
+                <p>Base PROJETS comprenant les tables développeurs et jeux.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Captures et documentation</h2>
+        <p>Quelques illustrations pourront être ajoutées ici pour présenter les étapes du projet.</p>
+        <div class="grille-projet">
+            <div class="capture-projet">Capture du schéma réseau physique</div>
+            <div class="capture-projet">Capture du schéma réseau logique</div>
+            <div class="capture-projet">Capture de la configuration Windows Server</div>
+            <div class="capture-projet">Capture des services installés</div>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Compétences mobilisées</h2>
+        <div class="competences">
+            <span>Windows Server 2025</span>
+            <span>Réseaux informatiques</span>
+            <span>Adressage IP</span>
+            <span>IIS</span>
+            <span>FTP</span>
+            <span>SQL Server</span>
+            <span>Gestion des droits</span>
+            <span>Cybersécurité</span>
+            <span>Travail en équipe</span>
+            <span>Documentation technique</span>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Bilan personnel</h2>
+        <p>
+            Ce projet m'a permis de mieux comprendre comment préparer et
+            déployer une infrastructure informatique répondant aux besoins
+            d'une entreprise. J'ai notamment pu approfondir la configuration
+            d'un serveur Windows, la mise en place de services réseau et la
+            gestion des autorisations.
+        </p>
+        <p>
+            Le travail en binôme m'a également appris à répartir les tâches,
+            à communiquer sur les différentes étapes et à produire une
+            documentation technique structurée.
+        </p>
+    </section>
+
+    <a class="btn-projet" href="realisations.html">Retour aux réalisations</a>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
