@@ -839,3 +839,82 @@ footer p { color: #7aafc8; font-size: 13px; }
 .lightbox-aide{grid-column:1/-1;justify-self:center;color:rgba(200,224,244,.58);font:400 11px 'Outfit',sans-serif;letter-spacing:.3px}
 .lightbox-projet button:focus-visible,.detail-projet .capture-image img:focus-visible{outline:3px solid #00d060;outline-offset:4px}
 @media(max-width:650px){.lightbox-projet{grid-template-columns:42px minmax(0,1fr) 42px;grid-template-rows:62px minmax(0,1fr) auto 28px;gap:0 4px;padding:0 8px 8px}.lightbox-identite{font-size:12px}.lightbox-actions{gap:8px}.lightbox-compteur{font-size:11px}.lightbox-fermer{width:38px;height:38px}.lightbox-navigation{width:36px;height:36px;font-size:28px}.lightbox-scene{padding:6px 2px}.lightbox-legende{max-width:96%;padding:8px 4px;font-size:12px}.lightbox-aide{font-size:9px;text-align:center}}
+
+
+/* Fenêtre popup centrée pour l'agrandissement des captures */
+.lightbox-projet {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(15, 30, 45, 0.58);
+    backdrop-filter: blur(3px);
+}
+.lightbox-projet[hidden] { display: none; }
+.popup-image-contenu {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    max-width: min(1000px, 92vw);
+    max-height: 90vh;
+    padding: 18px;
+    border: 1px solid #dce8f2;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 18px 60px rgba(13, 35, 57, 0.32);
+    animation: popup-image-entree .18s ease-out;
+}
+@keyframes popup-image-entree {
+    from { opacity: 0; transform: translateY(8px) scale(.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.popup-image-contenu .lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: calc(90vh - 100px);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 7px;
+    background: #f5f8fc;
+}
+.popup-image-legende {
+    margin: 12px 38px 0;
+    color: #4a6a8a;
+    text-align: center;
+    font: 500 14px/1.5 'Outfit', sans-serif;
+}
+.popup-image-contenu .lightbox-fermer {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    color: #ffffff;
+    background: #1b3a5c;
+    box-shadow: 0 3px 12px rgba(0,0,0,.2);
+    font: 300 27px/1 'Outfit', sans-serif;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+}
+.popup-image-contenu .lightbox-fermer:hover {
+    background: #00b050;
+    transform: rotate(90deg);
+}
+@media (max-width: 600px) {
+    .lightbox-projet { padding: 16px; }
+    .popup-image-contenu { max-width: 94vw; padding: 10px; }
+    .popup-image-contenu .lightbox-image { max-height: 78vh; }
+    .popup-image-contenu .lightbox-fermer { top: -10px; right: -10px; }
+    .popup-image-legende { font-size: 12px; }
+}
