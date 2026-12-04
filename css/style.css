@@ -683,16 +683,22 @@ footer p { color: #7aafc8; font-size: 13px; }
     display: flex;
     flex-wrap: wrap;
     gap: 9px;
+    background: transparent !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
 }
-.competences-projet span {
+.detail-projet .competences-projet span {
     display: inline-block;
-    background: rgba(0,176,80,0.12);
-    color: #007a38;
-    border: 1px solid rgba(0,176,80,0.18);
-    padding: 7px 12px;
-    border-radius: 7px;
-    font-size: 13px;
-    font-weight: 600;
+    background: #e4f2eb !important;
+    color: #176b3b !important;
+    border: 1px solid #bfe5d1 !important;
+    padding: 7px 13px !important;
+    margin: 0 !important;
+    border-radius: 7px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
 }
 .etape {
     border-left: 3px solid #00b050;
