@@ -718,13 +718,13 @@ footer p { color: #7aafc8; font-size: 13px; }
 /* Galeries de captures des projets */
 .galerie-captures {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
     align-items: start;
 }
 .capture-image {
     margin: 0;
-    padding: 12px;
+    padding: 10px;
     background: #f5f8fc;
     border: 1px solid #c8dff0;
     border-radius: 12px;
@@ -733,22 +733,25 @@ footer p { color: #7aafc8; font-size: 13px; }
 .capture-image img {
     display: block;
     width: 100%;
-    height: auto;
-    max-height: 480px;
+    height: 240px;
     object-fit: contain;
     object-position: center;
     border-radius: 7px;
     background: #ffffff;
 }
 .capture-image figcaption {
-    padding: 12px 4px 2px;
+    padding: 10px 3px 2px;
     color: #4a6a8a;
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: 13px;
+    line-height: 1.55;
 }
 .galerie-une-image {
-    grid-template-columns: minmax(0, 760px);
+    grid-template-columns: minmax(0, 520px);
 }
-@media (max-width: 600px) {
+@media (max-width: 850px) {
+    .galerie-captures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
     .galerie-captures { grid-template-columns: 1fr; }
+    .capture-image img { height: auto; max-height: 300px; }
 }
