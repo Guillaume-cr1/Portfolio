@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css?v=3">
 </head>
 <body>
 
@@ -162,12 +162,20 @@
 
     <section class="bloc-projet">
         <h2>Captures et documentation</h2>
-        <p>Quelques illustrations pourront être ajoutées ici pour présenter les étapes du projet.</p>
-        <div class="grille-projet">
-            <div class="capture-projet">Capture du schéma réseau physique</div>
-            <div class="capture-projet">Capture du schéma réseau logique</div>
-            <div class="capture-projet">Capture de la configuration Windows Server</div>
-            <div class="capture-projet">Capture des services installés</div>
+        <p>Voici quelques captures des travaux réalisés autour de l'infrastructure réseau et de la configuration des serveurs.</p>
+        <div class="galerie-captures">
+            <figure class="capture-image">
+                <img src="../images/projets/sch%C3%A9ma%20physique.png" alt="Schéma physique de l'infrastructure réseau des Forgeurs de Pixel" loading="lazy">
+                <figcaption>Schéma physique du réseau : organisation des équipements et des différents espaces de travail.</figcaption>
+            </figure>
+            <figure class="capture-image">
+                <img src="../images/projets/sch%C3%A9ma%20logique.png" alt="Schéma logique de l'infrastructure réseau des Forgeurs de Pixel" loading="lazy">
+                <figcaption>Schéma logique du réseau : postes, serveurs et connexions entre les bureaux.</figcaption>
+            </figure>
+            <figure class="capture-image">
+                <img src="../images/projets/configuration%20windows%20server.png" alt="Installation des rôles IIS et des services FTP dans Windows Server" loading="lazy">
+                <figcaption>Configuration de Windows Server : sélection des rôles IIS et des services FTP.</figcaption>
+            </figure>
         </div>
     </section>
 
@@ -207,5 +215,6 @@
 </main>
 
 <script src="../js/main.js"></script>
+<script src="../js/lightbox-projets.js?v=2"></script>
 </body>
 </html>
