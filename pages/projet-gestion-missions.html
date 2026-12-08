@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GestionMissions — Application Java | Guillaume Crampe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none;">Portfolio</a></div>
+        <ul class="nav-menu">
+            <li><a href="../index.html" class="nav-link">Accueil</a></li>
+            <li><a href="parcours.html" class="nav-link">Parcours</a></li>
+            <li><a href="competences.html" class="nav-link">Compétences</a></li>
+            <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+            <li class="nav-item-dropdown"><a href="stages/stage1.html" class="nav-link nav-dropdown-toggle">Stages <span class="dropdown-arrow">▾</span></a>
+                <ul class="nav-submenu">
+                    <li><a href="stages/stage1.html" class="nav-link">Stage de 1ère année</a></li>
+                    <li><a href="stages/stage2.html" class="nav-link">Stage de 2ème année</a></li>
+                </ul>
+            </li>
+            <li><a href="veille.html" class="nav-link">Veille</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<main class="detail-projet">
+    <a href="realisations.html" class="retour">← Retour aux réalisations</a>
+
+    <header class="intro-projet">
+        <h1>GestionMissions — Application de gestion des missions</h1>
+        <p>Conception et développement d'une application de bureau en Java permettant de gérer des agents, des missions et les participations des agents aux différentes missions. Le projet a été réalisé dans le cadre de ma deuxième année de BTS SIO, option SLAM.</p>
+        <div class="infos-projet">
+            <span>BTS SIO – SLAM</span>
+            <span>Application de bureau</span>
+            <span>Java</span>
+            <span>Java Swing</span>
+            <span>MySQL</span>
+        </div>
+    </header>
+
+    <section class="bloc-projet">
+        <h2>Présentation du projet</h2>
+        <p>GestionMissions est une application de bureau développée en Java. Elle a pour objectif de faciliter le suivi des agents, des missions et des participations associées. L'utilisateur peut gérer ces différentes informations depuis une interface graphique.</p>
+        <p>L'application s'appuie sur une base de données MySQL pour enregistrer les informations. La communication entre Java et la base de données est assurée par JDBC.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Fonctionnalités principales</h2>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>Gestion des agents</h3>
+                <p>Ajouter, consulter et modifier les informations des agents enregistrés dans l'application.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Gestion des missions</h3>
+                <p>Créer de nouvelles missions, consulter les missions existantes et modifier leurs informations.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Gestion des participations</h3>
+                <p>Associer des agents aux missions et gérer les participations enregistrées.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Architecture de l'application</h2>
+        <p>Le code est organisé en plusieurs packages afin de séparer les responsabilités et de rendre le projet plus facile à comprendre et à maintenir.</p>
+        <div class="grille-projet">
+            <article class="carte-projet">
+                <h3>IHM</h3>
+                <p>Regroupe les interfaces graphiques réalisées avec Java Swing et les interactions avec l'utilisateur.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Metier</h3>
+                <p>Contient les classes qui représentent les principaux objets de l'application : Agent, Mission et Participation.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>DAO</h3>
+                <p>Regroupe les classes chargées d'accéder aux données et d'exécuter les requêtes SQL.</p>
+            </article>
+            <article class="carte-projet">
+                <h3>Connexion</h3>
+                <p>Centralise la gestion de la connexion entre l'application Java et la base de données MySQL.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Base de données</h2>
+        <p>L'application utilise une base de données MySQL nommée <strong>gestion_mission</strong>. Elle repose sur trois tables principales :</p>
+        <ul>
+            <li><strong>agent :</strong> stocke les informations relatives aux agents.</li>
+            <li><strong>mission :</strong> contient les informations des missions.</li>
+            <li><strong>participation :</strong> permet de relier les agents aux missions auxquelles ils participent.</li>
+        </ul>
+        <p>Les échanges avec la base de données sont réalisés à l'aide de JDBC et des classes DAO.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Étapes de réalisation</h2>
+        <h3>1. Préparation du projet</h3>
+        <p>Mise en place du projet dans l'environnement de développement NetBeans et organisation des différents packages.</p>
+        <h3>2. Création des classes métier</h3>
+        <p>Développement des classes Agent, Mission et Participation pour représenter les données manipulées par l'application.</p>
+        <h3>3. Connexion à la base de données</h3>
+        <p>Configuration de la connexion MySQL avec JDBC et création des classes DAO pour effectuer les opérations sur les données.</p>
+        <h3>4. Développement des interfaces</h3>
+        <p>Réalisation des interfaces graphiques avec Java Swing pour permettre à l'utilisateur de gérer les agents, les missions et les participations.</p>
+        <h3>5. Tests de l'application</h3>
+        <p>Vérification du fonctionnement des différentes opérations de consultation, d'ajout et de modification des données.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Technologies et outils</h2>
+        <div class="competences-projet">
+            <span>Java</span>
+            <span>Java Swing</span>
+            <span>MySQL</span>
+            <span>JDBC</span>
+            <span>SQL</span>
+            <span>DAO</span>
+            <span>NetBeans</span>
+            <span>Git</span>
+            <span>GitHub</span>
+        </div>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Compétences mobilisées</h2>
+        <ul>
+            <li>Développer une application de bureau en Java.</li>
+            <li>Concevoir des interfaces graphiques avec Java Swing.</li>
+            <li>Organiser le code en séparant les interfaces, les classes métier et l'accès aux données.</li>
+            <li>Connecter une application à une base de données relationnelle avec JDBC.</li>
+            <li>Effectuer des opérations SQL pour consulter et modifier les données.</li>
+            <li>Utiliser Git et GitHub pour gérer les versions et partager le code source.</li>
+        </ul>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Bilan personnel</h2>
+        <p>Ce projet m'a permis de mettre en pratique la programmation orientée objet en Java et de développer une application avec une interface graphique. J'ai également travaillé sur la connexion à une base de données MySQL avec JDBC et sur l'organisation du code à l'aide de classes DAO.</p>
+        <p>Il m'a permis de mieux comprendre comment structurer une application de bureau en séparant les différentes responsabilités et de consolider mes compétences en développement Java et en gestion de bases de données.</p>
+    </section>
+
+    <section class="bloc-projet">
+        <h2>Code source</h2>
+        <p>Le code source du projet, ainsi que les fichiers nécessaires à sa mise en place, sont disponibles sur GitHub.</p>
+        <a class="btn-projet" href="https://github.com/Guillaume-cr1/GestionMissions" target="_blank" rel="noopener noreferrer">Consulter le dépôt GitHub</a>
+    </section>
+
+    <a href="realisations.html" class="btn-projet">Retour aux réalisations</a>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Guillaume Crampé — Portfolio. Tous droits réservés.</p>
+    </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
